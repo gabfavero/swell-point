@@ -1,0 +1,89 @@
+<app-navbarnt></app-navbarnt>
+
+<main>
+  <section class="Pagina-Inicial">
+    <div>
+      <img class="Imagem-surf " src="https://i.ibb.co/LhkYkMY8/pexels-jess-vide-5006974-1-1-1.png" alt="">
+      <h1 class="frase-inicio">SURF NESSE<br>SWELL</h1>
+      <p class="frase-dois-inicio">Para amantes do surf.</p>
+    </div>
+    <div>
+
+      <img class="quicksilver" src="https://i.ibb.co/7Jp67yYF/image-8.png" alt="">
+      <img class="hurley" src="https://i.ibb.co/LKdnvRp/image-6.png" alt="">
+      <img class="red-bull" src="https://i.ibb.co/0pn8t7SQ/image-4.png" alt="">
+    </div>
+  </section>
+  <section class="Pagina-segunda" id="sobre-nos">
+    <div>
+      <h1 class="titulo-pag2">Sobre Nós</h1>
+    </div>
+
+    <div>
+      <img class="Imagem-azul" src="https://i.ibb.co/ZzyvSf9S/Rectangle-5.png" alt="">
+      <img class="Imagem-medina" src="https://i.ibb.co/9kc5sn3R/image-11.png" alt="">
+
+      <p class="paragrafo-2pag">O Swell nasceu pra resolver um problema simples: surfista perde tempo procurando
+        onde surfar.
+
+        <br> Reunimos fotos e informações dos melhores picos do Brasil em um só lugar. Condições de mar, nível
+        de dificuldade, melhor maré, melhor época — tudo o que você precisa saber antes de pegar a prancha e ir.
+      </p>
+
+      <p class="paragrafo-2pag-2">Cada pico tem sua personalidade. Tem onda pra iniciante, onda pra quem já dropou
+        muita parede e onda que vai te testar de verdade. <br>Aqui você encontra tudo isso com fotos reais,
+        avaliações de surfistas e informações atualizadas de quem vive no mar.</p>
+      <img class="Imagem-azul-pequena" src="https://i.ibb.co/qYnqTC2j/Rectangle-7.png" alt="">
+    </div>
+  </section>
+
+  <section class="Pagina-terceira" id="praias">
+    <h1 class="titulo-pag3"> Principais Praias</h1>
+
+
+
+    <carousel>
+      @for (item of artigos(); track $index) {
+        <slide>
+          <img [src]="item.image_url" alt="first slide" style="display: block; width: 100%; height: 75vh; object-fit: cover;">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="faveros-title">{{item.name}}</h3>
+            <p class="faveros-desc">{{item.description}}</p>
+          </div>
+        </slide>
+      }
+    </carousel>
+  </section>
+
+  <section class="Pagina-quarta" id="eventos">
+    <h1 class="titulo-pag4"> Eventos </h1>
+
+    <div class="eventos-container">
+      <div class="evento-card">
+        <a routerLink="/paginas/wsl-componente" class="evento-card">
+        <img class="evento-imagem" src="https://i.ibb.co/v6rhVBxS/image-16.png" alt="WSL Saquarema 2026">
+        <p class="evento-legenda">WSL- Saquarema 2026</p>
+      </a>
+      </div>
+
+      <div class="evento-card">
+        <a routerLink="/paginas/body-board-componente" class="evento-card">
+        <img class="evento-imagem" src="https://i.ibb.co/13bdv4s/image-17.png" alt="BodyBoard Niterói 2026">
+        <p class="evento-legenda">BodyBoard - Niterói 2026</p>
+      </a>
+      </div>
+
+      <div class="evento-card">
+        <a routerLink="/paginas/aspi-componente" class="evento-card">
+        <img class="evento-imagem" src="https://i.ibb.co/qMqxPV5f/image-18.png" alt="ASPI Itajaí 2026">
+        <p class="evento-legenda">ASPI - Itajaí 2026</p>
+      </a>
+      </div>
+    </div>
+
+    <img class="faixa-areia" src="https://i.ibb.co/274tRGVG/Captura-de-tela-1-7-2026-141420-www-figma-com.jpg" alt="Faixa de areia">
+
+  </section>
+
+</main>
+<app-footer-component></app-footer-component>

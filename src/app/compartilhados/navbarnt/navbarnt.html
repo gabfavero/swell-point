@@ -1,0 +1,55 @@
+<header class="cabecalho">
+
+    <img class="logo" src="https://i.ibb.co/353rL3tn/image-2.png" alt="Logo Swell Point">
+
+    <nav class="navbar">
+
+        <ul class="nav-lista">
+            <li>
+                <a routerLink="/inicio" routerLinkActive="ativo" class="nav-link">
+                    Início
+                </a>
+            </li>
+
+            <li>
+                <a routerLink="/inicio" fragment="sobre-nos" routerLinkActive="ativo" class="nav-link">
+                    Sobre nós
+                </a>
+            </li>
+
+            <li>
+                <a routerLink="/inicio" fragment="praias" class="nav-link">
+                    Praias
+                </a>
+            </li>
+
+            <li>
+                <a routerLink="/inicio" fragment="eventos" class="nav-link">
+                    Eventos
+                </a>
+            </li>
+        </ul>
+
+        @if (authService.isLoggedIn()) {
+
+        <button class="nav-link btn-artigo" type="button" (click)="authService.logout()">
+            Sair
+        </button>
+
+        <a routerLink="/admin/dashboard" class="nav-link btn-artigo">
+            Dashboard
+        </a>
+
+
+
+        } @else {
+
+        <a routerLink="/login" class="nav-link btn-login">
+            Login
+        </a>
+
+        }
+
+    </nav>
+
+</header>

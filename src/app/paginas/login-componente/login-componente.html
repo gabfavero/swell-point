@@ -1,0 +1,100 @@
+<div class="login-pagina">
+
+  <div class="login-painel-esquerdo fundo-pontos">
+
+    <a routerLink="/inicio" class="logo">
+      <img src="https://i.ibb.co/353rL3tn/image-2.png" alt="">
+    </a>
+
+    <div>
+      <h2 class="login-frase typing">
+        Reme até a
+        <br>
+      </h2>
+
+      <h2 class="login-frase typing delay-type-2">
+        próxima onda
+      </h2>
+
+      <h2 class="login-frase typing delay-type-3">
+        <span>valer a pena.</span>
+      </h2>
+    </div>
+
+    <span></span>
+
+  </div>
+
+  <div class="login-painel-direito">
+
+    <div class="login-form-card card-brilho">
+
+      <h1 class="login-titulo">Bem-vindo!</h1>
+      <p class="login-subtitulo">
+        Entre com sua conta para continuar
+      </p>
+
+      <form
+        class="login-form"
+        [formGroup]="loginForm"
+        (ngSubmit)="onsubmit()">
+
+        <div class="campo-grupo">
+          <label class="campo-label" for="email">
+            E-mail
+          </label>
+
+          <input
+            class="campo-input"
+            type="email"
+            id="email"
+            placeholder="seu@email.com"
+            formControlName="email">
+        </div>
+
+        <div class="campo-grupo">
+
+          <label class="campo-label" for="senha">
+            Senha
+          </label>
+
+          <input
+            class="campo-input"
+            type="password"
+            id="senha"
+            placeholder="••••••••"
+            formControlName="password">
+
+          <a
+            class="login-esqueceu"
+            routerLink="/esqueceu-senha">
+            Esqueceu a senha?
+          </a>
+
+        </div>
+
+        <button
+          class="btn-primario login-btn-submit"
+          type="submit"
+          [disabled]="loginForm.invalid">
+
+          Entrar na conta
+
+          <i class="fas fa-sign-in-alt"></i>
+
+        </button>
+
+      </form>
+
+      <p class="login-cadastro-link">
+        Ainda não tem conta?
+        <a routerLink="/cadastro">
+          Criar conta grátis
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
+</div>

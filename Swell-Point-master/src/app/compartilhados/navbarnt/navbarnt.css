@@ -1,0 +1,109 @@
+@import url('https://fonts.google.com/share?selection.family=Jockey+One');
+:root {
+    --cor-fundo: #fafaf8;
+    --cor-escuro: #0f0f0f;
+    --cor-texto: #003755;
+    --cor-texto-suave: #555;
+    --cor-cinza: #888;
+    --cor-borda: #bcbcb9;
+    --cor-principal: #e85d26;
+    --cor-principal-hover: #cf4e1e;
+    --cor-principal-claro: #fde8dc;
+    --cor-sucesso: #22c55e;
+    --cor-erro: #ef4444;
+    --cor-aviso: #f59e0b;
+
+    /* Fontes */
+
+    --fonte-titulo: serif;
+    --fonte-corpo: sans-serif;
+    
+
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    width: 95vw; /* largura da parada*/
+    margin: 0 auto;
+    margin-top: 20px; /*desgruda de cima*/
+    height: 75px;
+    background-color: rgba(255, 255, 255, 0.521);
+    border-radius: 100px;
+    z-index: 9999;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    /* backdrop-filter: blur(5px); */
+}
+
+.logo {
+   width: auto;
+   height: 70px;
+    
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-lista {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin-top: 15px;
+}
+.nav-link {
+    display: inline-block;
+    font-size: 25px;
+    font-weight: 600;
+    color: #003755;
+    transition: transform 0.5s ease;
+    font-family: 'Jockey One', sans-serif;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+.ativo {
+    color: aqua;
+}
+.btn-login {
+    padding: 8px 40px;
+    border-bottom: 1px solid var(--cor-borda);
+    background-color: #003755;
+    color: white;
+    border-radius: 100px;
+}
+
+.btn-sair{
+    padding: 8px 40px;
+    background-color: #003755;
+    border-bottom: 1px color #003755;
+    color: rgb(255, 255, 255);
+    border-radius: 100px;
+    font-family: 'Jockey One', sans-serif;
+    font-size: 25px;
+}
+
+
+.btn-sair:hover{
+    transform: translateY(-2px);
+}
+
+.btn-artigo{
+    padding: 8px 40px;
+    background-color: #003755;
+    border-bottom: 1px color #003755;
+    color: rgb(255, 255, 255);
+    border-radius: 100px;
+    font-family: 'Jockey One', sans-serif;
+    font-size: 25px;
+}
+
+.btn-artigo:hover{
+    transform: translateY(-2px);
+}

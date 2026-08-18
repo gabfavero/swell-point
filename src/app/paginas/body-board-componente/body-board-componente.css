@@ -1,0 +1,158 @@
+.pagina {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 60px 120px 100px;
+  box-sizing: border-box;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 320px;
+  margin: 0 auto 60px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 55, 85, 0.75) 100%);
+}
+
+.hero-texto {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  text-align: left;
+  max-width: 500px;
+}
+
+.hero-texto h1 {
+  font-family: 'Oooh Baby', cursive;
+  font-size: 48px;
+  color: #ffffff;
+  font-weight: 800;
+  margin: 0;
+  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4);
+  line-height: 1.1;
+}
+
+.ficha-evento {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background-color: #a8d4e6;
+  padding: 25px 30px;
+  border-radius: 16px;
+  margin: 0 auto 60px;
+  max-width: 900px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.ficha-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Jockey One', cursive;
+  color: #003755;
+  min-width: 180px;
+  text-align: center;
+}
+
+.ficha-item strong {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.ficha-item span {
+  font-size: 16px;
+}
+
+.cards-info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card-info {
+  background-color: #f5f9fb;
+  border-radius: 16px;
+  padding: 35px 40px;
+  box-shadow: 0 4px 12px rgba(0, 55, 85, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-info:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 55, 85, 0.14);
+}
+
+.subtitulo {
+  font-family: 'Jockey One', cursive;
+  font-size: 28px;
+  color: #003755;
+  margin-bottom: 15px;
+  border-left: 5px solid #a8d4e6;
+  padding-left: 15px;
+}
+
+.card-info p {
+  font-family: 'Jockey One', cursive;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #003755;
+  margin: 0;
+}
+
+.lista-dicas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Jockey One', cursive;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #003755;
+}
+
+.lista-dicas li {
+  margin-bottom: 10px;
+  padding-left: 30px;
+  position: relative;
+}
+
+.lista-dicas li::before {
+  content: "🌊";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.btn-voltar {
+  display: block;
+  width: fit-content;
+  margin: 60px auto 0;
+  padding: 14px 40px;
+  background-color: #003755;
+  color: #ffffff;
+  font-family: 'Jockey One', cursive;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-voltar:hover {
+  background-color: #005580;
+}

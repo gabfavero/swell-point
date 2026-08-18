@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jockey+One&display=swap');
+
+main
+{
+    position: relative; /*pra manter os elementos dentro da mai*/
+    height: 100vh; /*altura total da tela visivel*/
+    width: 100vw;  /*total da largura visivel*/  
+
+}
+
+main * {
+    position: absolute; /*consegue movimentar livremente dentro do position relative*/
+    top: 0; /*posicao no topo*/
+}
+
+
+/* ================================================================
+   login.css — CSS ESPECÍFICO DA PÁGINA DE LOGIN
+   Linka junto com style.css no <head> do login.html
+================================================================ */
+
+
+/* ================================================================
+   LAYOUT — Tela dividida em dois painéis
+================================================================ */
+.login-pagina {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+  }
+  
+  
+  /* ================================================================
+     PAINEL ESQUERDO — Decorativo (fundo escuro com logo)
+  ================================================================ */
+  .login-painel-esquerdo {
+    background-color: var(--cor-escuro);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px;
+    color: var(--cor-fundo);
+  }
+  
+  .login-painel-esquerdo .logo {
+    color: var(--cor-fundo);
+  }
+  
+  .login-frase {
+    font-size: 70px;
+    line-height: 1.2;
+    color: var(--cor-texto);
+    font-family: var();
+    font-family: 'Jockey One', cursive;
+    font-weight: 400; /* diminui a grossura */
+    letter-spacing: 2px;
+
+  }
+
+  .typing{
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: 
+      typing 3s steps(30,end) forwards
+    ;
+
+
+  }
+
+  .delay-type-2 {
+    animation-delay: 1.5s;
+  }
+
+  .delay-type-3 {
+    animation-delay: 3s;
+  }
+  @keyframes typing {
+    from{width: 0;}
+    to {width: 100%;}
+  }
+
+  
+  
+  .linha-acento {
+    width: 48px;
+    height: 3px;
+    background: linear-gradient(to right, var(--cor-acento), transparent);
+    border-radius: 4px;
+    margin-bottom: var(--espaco-md);
+  }
+  
+  
+  /* ================================================================
+     PAINEL DIREITO — Formulário de login
+  ================================================================ */
+  .login-painel-direito {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    background-color: var(--cor-texto);
+  }
+  
+  .login-form-card {
+    width: 80%;
+    max-width: 500px; /* aumentei de 400px para 500px */
+    
+    background-color: rgb(253, 253, 253);
+    backdrop-filter: blur(10px);
+
+    padding: 80px; /* mais espaço interno */
+
+    border-radius: 28px; /* deixa o quadrado arredondado */
+
+    animation: subirFadeIn 0.5s ease both;
+    color: rgb(2, 2, 2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15);
+}
+  
+  .login-titulo {
+    font-size: 34px;
+    margin-bottom: var(--espaco-sm);
+    font-family: 'Jockey One', cursive;
+    font-weight: 400; /* diminui a grossura */
+    letter-spacing: 2px;
+    color: #003755;
+    position: relative;
+    top: -20px !important;
+    
+  }
+  
+  .login-subtitulo {
+    font-size: 15px;
+    color: black;
+    margin-bottom: var(--espaco-xl);
+    position: relative;
+    top: -10px !important;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-md);
+     position: relative;
+    top: 10px !important;
+  }
+  
+  .login-esqueceu {
+    font-size: 13px;
+    color: var(--cor-acento);
+    text-align: right;
+    display: block;
+    margin-top: 2px;
+    transition: opacity var(--transicao);
+  }
+  
+  .login-esqueceu:hover {
+    opacity: 0.75;
+  }
+  
+  .login-btn-submit {
+    width: 100%;
+    padding: 16px;
+    background-color: #003755;
+    color: white;
+    border: none; /* remove a borda preta */
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn-submit:hover {
+    background-color: #00507c;
+    transform: scale(1.05);
+}
+
+.login-btn-submit:focus,
+.login-btn-submit:active {
+    background-color: #003755;
+    border: none;
+    outline: none; /* remove o contorno preto do navegador */
+    box-shadow: none;
+    transform: scale(1.1);
+}
+  
+  .login-cadastro-link {
+    text-align: center;
+    margin-top: var(--espaco-lg);
+    font-size: 14px;
+    color: black;
+    position: relative;
+    top: 10px !important;
+  }
+  
+  .login-cadastro-link a {
+    color: #003755;
+    font-weight: 500;
+    transition: opacity var(--transicao);
+    
+    
+  }
+  
+  .login-cadastro-link a:hover {
+    opacity: 0.75;
+  }
+  
+  
+  /* ================================================================
+     🎓 AVANÇADO — EFEITO DE BRILHO NO CARD AO PASSAR O MOUSE
+     Ainda não vimos isso em aula!
+  
+     O que faz: quando o mouse passa sobre o card do formulário,
+     um brilho sutil aparece no canto superior esquerdo.
+  
+     Como usar: aplique .card-brilho em qualquer .artigo ou
+     .card-stat para dar mais profundidade ao hover.
+  ================================================================ */
+  
+  input:focus {
+    outline: none;
+    border: 1px solid #003755;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.3);
+}

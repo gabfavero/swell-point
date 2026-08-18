@@ -1,0 +1,158 @@
+.esqueceu-a-senha {
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("https://i.ibb.co/trCgGF7/4f1c2ca4-fa40-4595-ac42-540876948d35.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: white;
+    background-position-x: right;
+    padding-left: 90px;
+
+}
+
+.card-esqueceu {
+
+    width: 450px;
+
+    min-height: 680px;
+
+    background: #fff;
+
+    border: 1px solid #ececec;
+
+    border-radius: 45px;
+
+    padding: 45px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .05);
+
+}
+
+.titulo {
+
+    font-size: 56px;
+
+    font-weight: 800;
+
+    color: #111;
+
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+
+}
+
+.texto {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    color: #2f2f2f;
+
+    margin-bottom: 60px;
+
+}
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-bottom: 40px;
+
+}
+
+.input-group label {
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    color: #111;
+
+}
+
+.input-group input {
+
+    width: 100%;
+
+    height: 58px;
+
+    border: 1px solid #d7d7d7;
+
+    border-radius: 40px;
+
+    padding: 0 22px;
+
+    font-size: 17px;
+
+    outline: none;
+
+    transition: .25s;
+
+}
+
+.input-group input:focus {
+
+    border-color: #1a4368;
+
+    box-shadow: 0 0 0 4px rgba(26, 67, 104, .10);
+
+}
+
+.btn-enviar {
+
+    width: 100%;
+
+    height: 62px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background: #173d63;
+
+    color: white;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+}
+.btn-enviar a {
+
+    color: #003755;
+  
+    text-decoration: none;
+  
+    font-weight: 700;
+  
+    cursor: pointer;
+  
+    transition: color .2s ease, text-decoration .2s ease;
+  }
+  
+  .btn-enviar:hover {
+  
+    color: #ffffff;
+  
+    transform: translateY(-4px);
+  }

@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap');
+
+
+
+:root {
+  --cor-borda: #bcbcb9;
+  --cor-principal: #e85d26;
+  --cor-principal-hover: #cf4e1e;
+  --cor-principal-claro: #fde8dc;
+  --cor-sucesso: #22c55e;
+  --cor-erro: #ef4444;
+  --cor-aviso: #f59e0b;
+  --cor-escuro: white;
+  --cor-texto: #003755;
+
+
+  /* Adiciona as que faltam */
+  --cor-fundo: #000;
+  /* ou a cor que quiser */
+  --cor-texto-suave: #444f66;
+  /* ou a cor que quiser */
+
+  --fonte-titulo: serif;
+  --fonte-corpo: sans-serif;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  font-family: var(--fonte-corpo);
+  overflow-x: hidden;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+}
+
+.campo-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: black;
+  letter-spacing: 0.3px;
+  position: relative;
+  top: 6px !important;
+}
+
+.campo-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--cor-borda);
+  border-radius: 16px;
+  font-size: 15px;
+  color: var(--cor-texto);
+  background-color: #fff;
+  transition: border-color var(--transicao), box-shadow var(--transicao);
+  outline: none;
+  /* Remove a borda azul grossa padrão de navegadores */
+}
+
+/* Glow Estilizado de Foco */
+.campo-input:focus {
+  border-color: black;
+  box-shadow: 0 0 0 3px rgba(232, 93, 38, 0.12);
+  background-color: #adadad42;
+}
+
+.campo-input::placeholder {
+  color: #bbb;
+}
+
+.campo-input.erro {
+  border-color: var(--cor-erro);
+}
+
+.campo-mensagem-erro {
+  font-size: 12px;
+  color: var(--cor-erro);
+}

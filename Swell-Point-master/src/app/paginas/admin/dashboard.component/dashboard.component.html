@@ -1,0 +1,71 @@
+<div class="pagina-dashboard">
+
+    <div class="cabecalho">
+
+        <div class="titulo">
+            
+            <a class="logo" routerLink="/inicio">
+            <img src="https://i.ibb.co/353rL3tn/image-2.png" alt="Logo">
+            </a>
+
+            <div class="texto">
+
+                <h1>Swell Point</h1>
+
+                <p>Gerencie as praias cadastradas.</p>
+
+            </div>
+
+        </div>
+
+        <a class="novapraia" routerLink="/admin/cadastrar">Nova Praia</a>
+
+    </div>
+
+    <div class="conteudo-principal">
+
+
+
+        <div class="painel-praias">
+
+            <h2>Praias cadastradas</h2>
+
+            <div class="cards">
+
+                @for (item of artigos(); track item.id) {
+
+                <div class="card">
+
+                    <img [src]="item.image_url ? item.image_url : 'https://placehold.co/600x400?text=Sem+Imagem'"
+                        alt="Imagem">
+
+                    <div class="conteudo">
+
+                        <h3>{{ item.name }}</h3>
+
+                        <p>{{ item.description }}</p>
+
+                        <button class="btn-excluir" type="button" (click)="deletarArtigo(item.id)">
+
+                            Deletar Praia
+
+                        </button>
+                        <a class="editar" [routerLink]="['/admin/editar', item.id]">Editar</a>
+
+                    </div>
+
+                </div>
+
+                } @empty {
+
+                <p class="vazio">Nenhuma praia cadastrada ainda.</p>
+
+                }
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

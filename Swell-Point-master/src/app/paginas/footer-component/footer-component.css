@@ -1,0 +1,41 @@
+.footer {
+    background-color: #98D2E8;
+    width: 100vw;
+}
+
+.imagem-mar {
+    width: 100%;
+    height: 400px; /* menor */
+    object-fit: cover; /*nn distorce a imagem*/
+}
+
+
+.imagem-logo {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 240px;
+    padding-right: 50px;
+}
+
+.footer-lista {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    font-family: 'Jockey One', sans-serif;
+    font-size: 25px;
+}
+
+.direitos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    padding-bottom: 16px;
+}
